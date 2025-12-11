@@ -3,3 +3,4 @@ grep -oiv "quijote" a.txt|wc -l a.txt
 grep -roi "quijote"|wc -l
 grep -roiv "quijote"|wc -l
 git fetch . quijote:master
+sed -i 's/panza/barriga/g' a.txt
