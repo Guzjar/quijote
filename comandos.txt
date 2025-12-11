@@ -4,3 +4,4 @@ grep -roi "quijote"|wc -l
 grep -roiv "quijote"|wc -l
 git fetch . quijote:master
 sed -i 's/panza/barriga/g' a.txt
+sed -i 's/panza/barriga/gi' a.txt
