@@ -1,3 +1,5 @@
 grep -oi "quijote" a.txt|wc -l a.txt
 grep -oiv "quijote" a.txt|wc -l a.txt
 grep -roi "quijote"|wc -l
+grep -roiv "quijote"|wc -l
+git fetch . quijote:master
