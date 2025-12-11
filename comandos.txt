@@ -1,2 +1,3 @@
 grep -oi "quijote" a.txt|wc -l a.txt
 grep -oiv "quijote" a.txt|wc -l a.txt
+grep -roi "quijote"|wc -l
